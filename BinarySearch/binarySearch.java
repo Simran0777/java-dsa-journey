@@ -1,5 +1,5 @@
 public class binarySearch{
-    public static int binarySearch(int [] arr,int target){
+    public static int binarysearch(int [] arr,int target){
         int low=0;
         int high=arr.length-1;
         while(low<=high){
@@ -19,6 +19,6 @@ public class binarySearch{
         public static void main(String[] args){
         int [] arr={10,20,30,40,50};
         int target=40;
-        System.out.println(binarySearch(arr,target));
+        System.out.println(binarysearch(arr,target));
         }
     }
